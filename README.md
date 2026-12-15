@@ -91,14 +91,6 @@ Hi, I'm **Sidhant Hansda**. When I'm not coding, you'll find me:
   <a href="https://render.com/docs"><img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" title="Render" /></a>
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Sidhant322129">
-    <img src="https://streak-stats.demolab.com/?user=Sidhant322129&theme=tokyonight&hide_border=true&v=2" alt="GitHub Streak Stats" />
-  </a>
-</p>
-
 ## 🐍 Contribution Graph
 
 <picture>
